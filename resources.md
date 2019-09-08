@@ -2,7 +2,7 @@
 
 ## Lecture Notes
 
-* Carlos Martins, "Sincronização com Monitores na CLI e na Infra-estrutura Java", 2009 (in Portuguese) - [https://1920moodle.isel.pt/pluginfile.php/892907/course/section/56137/Synchronization_3rd.pdf](https://1920moodle.isel.pt/pluginfile.php/892907/course/section/56137/Synchronization_3rd.pdf)
+* Carlos Martins, ["Sincronização com Monitores na CLI e na Infra-estrutura Java"](https://1920moodle.isel.pt/pluginfile.php/892907/course/section/56137/Synchronization_3rd.pdf), 2009.
 
 ## Books
 
